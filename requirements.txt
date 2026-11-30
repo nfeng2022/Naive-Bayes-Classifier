@@ -1,0 +1,5 @@
+# Core classifier requires ZERO external packages (Python standard library only).
+# Optional packages below are only for plotting and running tests:
+matplotlib>=3.7
+numpy>=1.24
+pytest>=7.4
